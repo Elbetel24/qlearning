@@ -1,0 +1,39 @@
+group,name,success_mean,success_std,return_mean,return_std,steps_mean,steps_std,n_success_mean,efficiency,runs_ok
+Main,Q-learning (baseline),100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Main,Random actions,5.2,1.9390719429665317,-98.273,0.7025389668908036,77.91845238095239,6.6615765272367256,5.2,0.17967502654637402,0
+Training episodes,50,0.0,0.0,-100.0,0.0,nan,nan,0.0,nan,0
+Training episodes,100,0.0,0.0,-100.0,0.0,nan,nan,0.0,nan,0
+Training episodes,200,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Training episodes,300,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Training episodes,500,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Training episodes,2000 (base),100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Learning rate alpha @2000 ep,alpha=0.01,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Learning rate alpha @2000 ep,alpha=0.1 (base),100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Learning rate alpha @2000 ep,alpha=0.5,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Learning rate alpha @2000 ep,alpha=1.0,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Discount gamma @2000 ep,gamma=0.5,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Discount gamma @2000 ep,gamma=0.9,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Discount gamma @2000 ep,gamma=0.99 (base),100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Epsilon schedule @2000 ep,const 0.1,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Epsilon schedule @2000 ep,decay 0.95,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Epsilon schedule @2000 ep,decay 0.995 (base),100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Epsilon schedule @2000 ep,decay 0.9995,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Reward design @2000 ep,"step -1, goal +10 (base)",100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Reward design @2000 ep,no step penalty,100.0,0.0,-3.2,0.6,14.2,0.6,100.0,0.9859154929577465,10
+Reward design @2000 ep,bump penalty -2,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Learning rate alpha @200 ep,alpha=0.01,0.0,0.0,-100.0,0.0,nan,nan,0.0,nan,0
+Learning rate alpha @200 ep,alpha=0.1 (base),100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Learning rate alpha @200 ep,alpha=0.5,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Learning rate alpha @200 ep,alpha=1.0,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Discount gamma @200 ep,gamma=0.5,40.0,48.98979485566356,-61.2,47.52010100999365,14.0,0.0,40.0,1.0,4
+Discount gamma @200 ep,gamma=0.9,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Discount gamma @200 ep,gamma=0.99 (base),100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Epsilon schedule @200 ep,const 0.1,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Epsilon schedule @200 ep,decay 0.95,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Epsilon schedule @200 ep,decay 0.995 (base),100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Epsilon schedule @200 ep,decay 0.9995,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Reward design @200 ep,"step -1, goal +10 (base)",100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Reward design @200 ep,no step penalty,100.0,0.0,-3.2,0.6,14.2,0.6,100.0,0.9859154929577465,10
+Reward design @200 ep,bump penalty -2,100.0,0.0,-3.0,0.0,14.0,0.0,100.0,1.0,10
+Stochastic env,"Q-learning, slip 10%",100.0,0.0,-4.700000000000001,0.1322875655532295,15.7,0.13228756555322946,100.0,0.89171974522293,10
+Stochastic env,"Random, slip 10%",4.8,1.8330302779823362,-98.36,0.6057392178157184,76.44583333333333,6.550552616637266,4.8,0.18313620755436857,0
